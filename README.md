@@ -714,11 +714,3 @@ console.log(isEven(11)); // false
 | Function call | `name(5)` |
 | Type conversion | `Number(value)` |
 | Check type | `typeof value` |
-
-## Teacher notes
-
-Use the examples as independent snippets; redeclaring the same `const` or `let` in the same scope causes an error. The companion `examples.js` can be run with `node examples.js` and isolates examples in separate blocks.
-
-Prioritize greater/less than, inclusive boundaries, negative numbers, operator precedence, percentages, range checks and functions. The timing assumes selective live demonstrations, not typing every snippet. The reference table is not a separate timed lesson segment.
-
-Teaching progression: understand the problem → identify inputs → formulate the mathematics → translate into JavaScript → test normal values and boundaries.
