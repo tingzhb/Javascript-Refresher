@@ -278,8 +278,8 @@ console.log(c); // 5
 Dividing 11 objects into groups of 4 leaves 3 objects.
 
 ```text
-[● ● ● ●] [● ● ● ●] [● ● ●]
-  Group 1   Group 2   Remainder
+[● ●] [● ●] [● ●] [● ●]  [● ● ●]
+  1     2     3     4   Remainder
 ```
 
 ```js
